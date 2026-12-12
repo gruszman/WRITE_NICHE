@@ -1,0 +1,31 @@
+{
+  "positions": {
+    "ADA/USD:USD": {
+      "side": "sell",
+      "entry": 0.12456,
+      "sl": 0.12575,
+      "tp1": 0.12324,
+      "tp2": 0.12204,
+      "atr": 0.0006621090327486815,
+      "contracts": 662.0,
+      "tp1_qty": 264.0,
+      "tp1_done": false,
+      "realized_pnl": 0.0
+    }
+  },
+  "cooldowns": {
+    "LINK/USD:USD": 1797002529.4412389,
+    "DOT/USD:USD": 1797007872.7715974,
+    "ADA/USD:USD": 1797014263.9373555
+  },
+  "last_candle_ts": {
+    "LINK/USD:USD": 1796981400000,
+    "DOT/USD:USD": 1797001200000,
+    "ADA/USD:USD": 1797018300000
+  },
+  "daily": {
+    "date": "2026-12-11",
+    "pnl": 0.5617,
+    "loss_streak": 1
+  }
+}

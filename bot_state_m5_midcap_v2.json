@@ -6,7 +6,7 @@
       "be_triggered": false,
       "partial_done": false,
       "dca_done": false,
-      "last_order_time": 1795483829.276349,
+      "last_order_time": 1797028187.1167736,
       "extreme_price": 0.0,
       "tp_shifts": 0,
       "initial_contracts": 0.0,
@@ -46,7 +46,7 @@
       "be_triggered": false,
       "partial_done": false,
       "dca_done": false,
-      "last_order_time": 1795443530.7204998,
+      "last_order_time": 1796512186.7161124,
       "extreme_price": 0.0,
       "tp_shifts": 0,
       "initial_contracts": 0.0,
@@ -59,7 +59,7 @@
       "be_triggered": false,
       "partial_done": false,
       "dca_done": false,
-      "last_order_time": 1795500082.0966249,
+      "last_order_time": 1796656104.4628694,
       "extreme_price": 0.0,
       "tp_shifts": 0,
       "initial_contracts": 0.0,
@@ -68,9 +68,9 @@
     }
   },
   "daily_stats": {
-    "date": "2026-11-24",
-    "realized_pnl_usdt": 0.1257555100000003,
+    "date": "2026-12-11",
+    "realized_pnl_usdt": -0.0004499999999995896,
     "loss_streak": 0,
-    "trades_count": 2
+    "trades_count": 1
   }
 }
