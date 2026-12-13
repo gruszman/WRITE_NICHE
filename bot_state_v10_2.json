@@ -20,7 +20,7 @@
       "entry_atr": 0.0,
       "be_done": false,
       "partial_done": false,
-      "last_order_time": 1797084639.3047159,
+      "last_order_time": 1797137490.5846627,
       "partial_lock_until": 0.0,
       "initial_contracts": 0.0,
       "was_open": false,
@@ -30,9 +30,9 @@
     }
   },
   "daily_stats": {
-    "date": "2026-12-12",
-    "realized_pnl_usdt": -0.7216630272000019,
-    "loss_streak": 2,
-    "trades_count": 2
+    "date": "2026-12-13",
+    "realized_pnl_usdt": -0.35920811519999923,
+    "loss_streak": 1,
+    "trades_count": 1
   }
 }
