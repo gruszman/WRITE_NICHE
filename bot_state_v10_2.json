@@ -1,17 +1,17 @@
 {
   "positions": {
     "XRP/USDT:USDT": {
-      "tp": 0.799884,
-      "sl": 0.7792555795723092,
-      "entry_atr": 0.0027253940729852336,
+      "tp": 0.0,
+      "sl": 0.0,
+      "entry_atr": 0.0,
       "be_done": false,
       "partial_done": false,
-      "last_order_time": 1797222648.4235125,
+      "last_order_time": 1797237034.1319818,
       "partial_lock_until": 0.0,
-      "initial_contracts": 32.0,
-      "was_open": true,
-      "managed_by_me": true,
-      "extreme_price": 0.7842,
+      "initial_contracts": 0.0,
+      "was_open": false,
+      "managed_by_me": false,
+      "extreme_price": 0.0,
       "trail_count": 0
     },
     "SOL/USDT:USDT": {
@@ -31,8 +31,8 @@
   },
   "daily_stats": {
     "date": "2026-12-14",
-    "realized_pnl_usdt": -0.3591404543999979,
-    "loss_streak": 1,
-    "trades_count": 1
+    "realized_pnl_usdt": -0.7290930669171558,
+    "loss_streak": 2,
+    "trades_count": 2
   }
 }
