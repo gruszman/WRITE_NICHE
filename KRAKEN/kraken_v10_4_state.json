@@ -1,5 +1,20 @@
 {
-  "positions": {},
+  "positions": {
+    "SOL/USD:USD": {
+      "side": "buy",
+      "contracts": 1.44,
+      "expected_rem": 0.87,
+      "entry": 56.97,
+      "sl": 56.304,
+      "tp1": 57.616,
+      "tp2": 58.272000000000006,
+      "atr": 0.41000000000000064,
+      "tp1_done": false,
+      "sl_order_id": "a375f5e7-82d5-4d2e-9b68-7f6fcb72e7f7",
+      "tp1_order_id": "a375f5e8-6bd0-448d-bca0-98690504c8e8",
+      "opened_at": 1797270317.3298206
+    }
+  },
   "cooldowns": {
     "SUI/USD:USD": 1796929812.275467,
     "XRP/USD:USD": 1796756168.3547084,
