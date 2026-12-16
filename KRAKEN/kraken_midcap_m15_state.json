@@ -1,10 +1,14 @@
 {
   "positions": {},
-  "cooldowns": {},
-  "last_candle_ts": {},
+  "cooldowns": {
+    "ADA/USD:USD": 1797426836.3771849
+  },
+  "last_candle_ts": {
+    "ADA/USD:USD": 1797416100000
+  },
   "daily": {
     "date": "2026-12-16",
-    "pnl": 0.0,
+    "pnl": 0.4056,
     "loss_streak": 0
   }
 }

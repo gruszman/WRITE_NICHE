@@ -1,0 +1,55 @@
+{
+  "positions": {
+    "LINK/USDT:USDT": {
+      "entry_price": 0.0,
+      "current_tp1": 0.0,
+      "current_tp2": 0.0,
+      "current_sl": 0.0,
+      "entry_atr": 0.0,
+      "be_triggered": false,
+      "partial_done": false,
+      "last_order_time": 0.0,
+      "last_candle_ts": 0,
+      "extreme_price": 0.0,
+      "initial_contracts": 0.0,
+      "was_open": false,
+      "managed_by_me": false
+    },
+    "AVAX/USDT:USDT": {
+      "entry_price": 0.0,
+      "current_tp1": 0.0,
+      "current_tp2": 0.0,
+      "current_sl": 0.0,
+      "entry_atr": 0.0,
+      "be_triggered": false,
+      "partial_done": false,
+      "last_order_time": 0.0,
+      "last_candle_ts": 0,
+      "extreme_price": 0.0,
+      "initial_contracts": 0.0,
+      "was_open": false,
+      "managed_by_me": false
+    },
+    "ADA/USDT:USDT": {
+      "entry_price": 0.0,
+      "current_tp1": 0.0,
+      "current_tp2": 0.0,
+      "current_sl": 0.0,
+      "entry_atr": 0.0,
+      "be_triggered": false,
+      "partial_done": false,
+      "last_order_time": 1797424134.7653246,
+      "last_candle_ts": 1797416100000,
+      "extreme_price": 0.0,
+      "initial_contracts": 0.0,
+      "was_open": false,
+      "managed_by_me": false
+    }
+  },
+  "daily_stats": {
+    "date": "2026-12-16",
+    "realized_pnl_usdt": 0.00012845000000039943,
+    "loss_streak": 0,
+    "trades_count": 1
+  }
+}
