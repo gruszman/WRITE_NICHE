@@ -6,7 +6,7 @@
       "entry_atr": 0.0,
       "be_done": false,
       "partial_done": false,
-      "last_order_time": 1797348174.6895304,
+      "last_order_time": 1797459014.8295033,
       "partial_lock_until": 0.0,
       "initial_contracts": 0.0,
       "was_open": false,
@@ -15,24 +15,24 @@
       "trail_count": 0
     },
     "SOL/USDT:USDT": {
-      "tp": 0.0,
-      "sl": 0.0,
-      "entry_atr": 0.0,
+      "tp": 53.007600000000004,
+      "sl": 54.644221764674356,
+      "entry_atr": 0.27256665496453525,
       "be_done": false,
       "partial_done": false,
-      "last_order_time": 1797212951.5449662,
+      "last_order_time": 1797464762.6053696,
       "partial_lock_until": 0.0,
-      "initial_contracts": 0.0,
-      "was_open": false,
-      "managed_by_me": false,
-      "extreme_price": 0.0,
+      "initial_contracts": 4.0,
+      "was_open": true,
+      "managed_by_me": true,
+      "extreme_price": 54.2,
       "trail_count": 0
     }
   },
   "daily_stats": {
-    "date": "2026-12-15",
-    "realized_pnl_usdt": 0.09020336000000104,
+    "date": "2026-12-17",
+    "realized_pnl_usdt": 0.0,
     "loss_streak": 0,
-    "trades_count": 1
+    "trades_count": 0
   }
 }
