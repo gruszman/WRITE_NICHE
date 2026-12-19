@@ -1,7 +1,23 @@
 {
-  "position": null,
+  "position": {
+    "side": "sell",
+    "entry": 3632.8,
+    "sl": 3636.91,
+    "tp1": 3624.58,
+    "risk_dist": 4.111657841414387,
+    "atr": 1.644663136565755,
+    "extreme_px": 3632.2,
+    "total_contracts": 0.026,
+    "rem_contracts": 0.026,
+    "tp1_qty": 0.015,
+    "be_active": false,
+    "partial_taken": false,
+    "trail_active": false,
+    "bars_in_trade": 2,
+    "realized_pnl": 0.0
+  },
   "cooldown_until": 1797514323.0484574,
-  "last_candle_ts": "2026-12-19T12:30:00+00:00",
+  "last_candle_ts": "2026-12-19T18:00:00+00:00",
   "daily": {
     "date": "2026-12-19",
     "pnl": 0.0,

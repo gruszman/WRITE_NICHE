@@ -1,1 +1,6 @@
-{}
+{
+  "PAXG/USD:USD": {
+    "bot": "KRAKEN_PAXG_JIFU_V3",
+    "ts": 1797701417.0504267
+  }
+}
