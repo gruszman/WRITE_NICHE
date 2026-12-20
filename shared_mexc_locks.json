@@ -1,1 +1,14 @@
-{}
+{
+  "XAU/USDT:USDT": {
+    "owner": "BOT2_SMC_V9",
+    "ts": 1797728391.0390062
+  },
+  "XRP/USDT:USDT": {
+    "owner": "BOT1_V10_PRO",
+    "ts": 1797728375.3569393
+  },
+  "BNB/USDT:USDT": {
+    "owner": "BOT2_SMC_V9",
+    "ts": 1797728391.0503488
+  }
+}
