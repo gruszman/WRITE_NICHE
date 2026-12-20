@@ -17,7 +17,7 @@
     "SOL/USDT:USDT": {
       "tp": 60.81922,
       "sl": 59.15294,
-      "entry_atr": 0.20352869080879693,
+      "entry_atr": 0.19869183376718533,
       "be_done": false,
       "partial_done": false,
       "last_order_time": 1797747344.6079338,
