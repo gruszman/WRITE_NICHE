@@ -1,6 +1,6 @@
 {
-  "PAXG/USD:USD": {
-    "bot": "KRAKEN_PAXG_JIFU_V3",
-    "ts": 1797778811.2583885
+  "XRP/USD:USD": {
+    "bot": "KRAKEN_V10_4_PRO_M15",
+    "ts": 1797808541.2195075
   }
 }
