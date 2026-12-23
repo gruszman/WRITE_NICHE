@@ -1,28 +1,28 @@
 {
   "positions": {
     "XRP/USD:USD": {
-      "side": "sell",
-      "contracts": 46.0,
-      "expected_rem": 46.0,
-      "entry": 0.7886,
-      "sl": 0.7777192857142857,
-      "tp1": 0.7761628571428572,
-      "tp2": 0.7636257142857142,
-      "atr": 0.00783571428571428,
-      "tp1_done": true,
-      "sl_order_id": "a386a0fe-978f-4255-917e-99f6888e26c2",
-      "tp1_order_id": null,
-      "opened_at": 1797978625.9359117
+      "side": "buy",
+      "contracts": 78.0,
+      "expected_rem": 47.0,
+      "entry": 0.7617,
+      "sl": 0.7544457142857144,
+      "tp1": 0.7687542857142857,
+      "tp2": 0.7759085714285715,
+      "atr": 0.004471428571428571,
+      "tp1_done": false,
+      "sl_order_id": "a386e9ac-6b8f-4a6b-a6d4-19581f6d83ba",
+      "tp1_order_id": "a386e9ad-53ad-4932-9944-24b23a4a29ad",
+      "opened_at": 1797998409.7771285
     }
   },
   "cooldowns": {
     "SUI/USD:USD": 1797523530.4077322,
-    "XRP/USD:USD": 1797817717.9061787,
+    "XRP/USD:USD": 1797997497.151458,
     "SOL/USD:USD": 1797613887.34113
   },
   "daily": {
     "date": "2026-12-23",
-    "pnl": 0.3731142857142844,
+    "pnl": 1.3667142857142822,
     "loss_streak": 0
   }
 }
