@@ -141,5 +141,44 @@
     "fee": 0.035775,
     "net": 0.033525,
     "win": true
+  },
+  "kraken_SUI/USD:USD_sell_1798140623722": {
+    "ts": 1798140623722,
+    "date": "2026-12-24",
+    "week": "2026-W52",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "SUI/USD:USD",
+    "bot": "2. Bot Altcoin M15 (v10.7 Pro)",
+    "gross": -0.6759,
+    "fee": 0.059556,
+    "net": -0.735456,
+    "win": false
+  },
+  "kraken_XRP/USD:USD_sell_1798150628662": {
+    "ts": 1798150628662,
+    "date": "2026-12-24",
+    "week": "2026-W52",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "XRP/USD:USD",
+    "bot": "2. Bot Altcoin M15 (v10.7 Pro)",
+    "gross": 0.2001,
+    "fee": 0.016313,
+    "net": 0.183788,
+    "win": true
+  },
+  "kraken_XRP/USD:USD_sell_1798152172186": {
+    "ts": 1798152172186,
+    "date": "2026-12-24",
+    "week": "2026-W52",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "XRP/USD:USD",
+    "bot": "2. Bot Altcoin M15 (v10.7 Pro)",
+    "gross": 0.2835,
+    "fee": 0.036214,
+    "net": 0.247286,
+    "win": true
   }
 }
