@@ -29,9 +29,9 @@ echo.
 REM --- 2. Boty MEXC (folder D:\phyton) ---
 call :LAUNCH "MEXC_INDEX_v6_9"  "D:\phyton" "bot_index_v6_9.py"
 call :LAUNCH "MEXC_ALT_v10_6"   "D:\phyton" "Bot_v10_6_Pro.py"
-call :LAUNCH "MEXC_MIDCAP_v2_2" "D:\phyton" "Bot_M15_MidCap_v2_2_Pro.py"
+call :LAUNCH "MEXC_MIDCAP_v2_2" "D:\phyton" "Bot_M15_MidCap_v2_3_Pro.py"
 call :LAUNCH "MEXC_SMC_v9"      "D:\phyton" "AsyncMexcSMCBot_v9_0.py"
-
+call :LAUNCH "Układ"      "D:\phyton\uklad" "mexc_bot.py"
 REM --- 3. Boty MEXC (podfolder D:\phyton\MEXC) ---
 call :LAUNCH "MEXC_JPY_v1"      "D:\phyton\MEXC" "jpy_mexc_live_v1.py"
 REM Wpisz dokladna nazwe i folder bota BTC H1, potem usun "REM ":
