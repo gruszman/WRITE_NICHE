@@ -479,5 +479,18 @@
     "fee": 0.025256,
     "net": -0.160056,
     "win": false
+  },
+  "mexc_ETH/USDT:USDT_sell_1797928204000": {
+    "ts": 1797928204000,
+    "date": "2026-12-22",
+    "week": "2026-W52",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "ETH/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": 0.9384,
+    "fee": 0.022635,
+    "net": 0.915765,
+    "win": true
   }
 }
