@@ -661,5 +661,83 @@
     "fee": 0.030007,
     "net": -0.076007,
     "win": false
+  },
+  "mexc_XAU/USDT:USDT_buy_1798403416000": {
+    "ts": 1798403416000,
+    "date": "2026-12-27",
+    "week": "2026-W52",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "XAU/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": -0.0301,
+    "fee": 0.029211,
+    "net": -0.059311,
+    "win": false
+  },
+  "mexc_ETH/USDT:USDT_sell_1798404547000": {
+    "ts": 1798404547000,
+    "date": "2026-12-27",
+    "week": "2026-W52",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "ETH/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": -0.1152,
+    "fee": 0.025584,
+    "net": -0.140784,
+    "win": false
+  },
+  "mexc_XAU/USDT:USDT_sell_1798384751000": {
+    "ts": 1798384751000,
+    "date": "2026-12-27",
+    "week": "2026-W52",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "XAU/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": 0.00945,
+    "fee": 0.02918,
+    "net": -0.01973,
+    "win": false
+  },
+  "mexc_BNB/USDT:USDT_sell_1798350324000": {
+    "ts": 1798350324000,
+    "date": "2026-12-27",
+    "week": "2026-W52",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "BNB/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": 0.0696,
+    "fee": 0.029914,
+    "net": 0.039686,
+    "win": true
+  },
+  "mexc_BNB/USDT:USDT_sell_1798378407000": {
+    "ts": 1798378407000,
+    "date": "2026-12-27",
+    "week": "2026-W52",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "BNB/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": -0.1432,
+    "fee": 0.029929,
+    "net": -0.173129,
+    "win": false
+  },
+  "mexc_XAU/USDT:USDT_sell_1798413109000": {
+    "ts": 1798413109000,
+    "date": "2026-12-28",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "XAU/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": -0.0839,
+    "fee": 0.029168,
+    "net": -0.113068,
+    "win": false
   }
 }
