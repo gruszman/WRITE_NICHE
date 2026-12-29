@@ -752,5 +752,44 @@
     "fee": 0.029328,
     "net": -0.183328,
     "win": false
+  },
+  "mexc_XRP/USDT:USDT_buy_1798492555000": {
+    "ts": 1798492555000,
+    "date": "2026-12-28",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "XRP/USDT:USDT",
+    "bot": "2. Bot Altcoin M15 (v10.4)",
+    "gross": -0.1551,
+    "fee": 0.040426,
+    "net": -0.195526,
+    "win": false
+  },
+  "mexc_XRP/USDT:USDT_buy_1798498255000": {
+    "ts": 1798498255000,
+    "date": "2026-12-28",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "XRP/USDT:USDT",
+    "bot": "2. Bot Altcoin M15 (v10.4)",
+    "gross": -0.144,
+    "fee": 0.039263,
+    "net": -0.183263,
+    "win": false
+  },
+  "mexc_XAU/USDT:USDT_sell_1798005607000": {
+    "ts": 1798005607000,
+    "date": "2026-12-23",
+    "week": "2026-W52",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "XAU/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": 0.06182,
+    "fee": 0.018001,
+    "net": 0.043819,
+    "win": true
   }
 }
