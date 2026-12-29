@@ -219,5 +219,18 @@
     "fee": 0.08238,
     "net": -0.83238,
     "win": false
+  },
+  "kraken_SUI/USD:USD_buy_1798511741889": {
+    "ts": 1798511741889,
+    "date": "2026-12-29",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "SUI/USD:USD",
+    "bot": "2. Bot Altcoin M15 (v10.7 Pro)",
+    "gross": -0.7189,
+    "fee": 0.082768,
+    "net": -0.801668,
+    "win": false
   }
 }

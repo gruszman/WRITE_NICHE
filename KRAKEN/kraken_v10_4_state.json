@@ -1,28 +1,13 @@
 {
-  "positions": {
-    "SUI/USD:USD": {
-      "side": "sell",
-      "contracts": 149.0,
-      "expected_rem": 90.0,
-      "entry": 0.5530751677852349,
-      "sl": 0.5579028571428571,
-      "tp1": 0.548097142857143,
-      "tp2": 0.5431942857142857,
-      "atr": 0.0030642857142857177,
-      "tp1_done": false,
-      "sl_order_id": "a392ab21-6cc7-4ffe-8505-e781cb799e00",
-      "tp1_order_id": "a392ab22-55f8-430c-83ae-c43d3c6bfe3f",
-      "opened_at": 1798503310.4968858
-    }
-  },
+  "positions": {},
   "cooldowns": {
-    "SUI/USD:USD": 1798502427.6566453,
+    "SUI/USD:USD": 1798513551.5300686,
     "XRP/USD:USD": 1798154876.4274797,
     "SOL/USD:USD": 1797613887.34113
   },
   "daily": {
     "date": "2026-12-29",
-    "pnl": 0.0,
-    "loss_streak": 0
+    "pnl": -0.718899999999991,
+    "loss_streak": 1
   }
 }
