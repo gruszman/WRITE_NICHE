@@ -4,14 +4,6 @@
     "XAU/USDT:USDT": 1798569900000
   },
   "positions": {
-    "BTC/USDT:USDT": {
-      "side": "short",
-      "qty": 15.0,
-      "entry": 48052.5,
-      "sl": 48533.025,
-      "tp": 47187.555,
-      "opened_ts": 1798566329
-    },
     "XAU/USDT:USDT": {
       "side": "short",
       "qty": 21.0,

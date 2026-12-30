@@ -817,5 +817,70 @@
     "fee": 0.024922,
     "net": 0.090678,
     "win": true
+  },
+  "mexc_XAU/USDT:USDT_sell_1798595193000": {
+    "ts": 1798595193000,
+    "date": "2026-12-30",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "XAU/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": -0.41134,
+    "fee": 0.024435,
+    "net": -0.435775,
+    "win": false
+  },
+  "mexc_BNB/USDT:USDT_buy_1798598094000": {
+    "ts": 1798598094000,
+    "date": "2026-12-30",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "BNB/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": 0.0956,
+    "fee": 0.014664,
+    "net": 0.080936,
+    "win": true
+  },
+  "mexc_BNB/USDT:USDT_buy_1798599404000": {
+    "ts": 1798599404000,
+    "date": "2026-12-30",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "BNB/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": 0.0728,
+    "fee": 0.014682,
+    "net": 0.058118,
+    "win": true
+  },
+  "mexc_XRP/USDT:USDT_buy_1798607253000": {
+    "ts": 1798607253000,
+    "date": "2026-12-30",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "XRP/USDT:USDT",
+    "bot": "2. Bot Altcoin M15 (v10.4)",
+    "gross": -0.1353,
+    "fee": 0.039677,
+    "net": -0.174977,
+    "win": false
+  },
+  "mexc_BNB/USDT:USDT_buy_1798607684000": {
+    "ts": 1798607684000,
+    "date": "2026-12-30",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "BNB/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": -0.1416,
+    "fee": 0.029261,
+    "net": -0.170861,
+    "win": false
   }
 }
