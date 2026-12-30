@@ -882,5 +882,18 @@
     "fee": 0.029261,
     "net": -0.170861,
     "win": false
+  },
+  "mexc_XRP/USDT:USDT_buy_1798619871000": {
+    "ts": 1798619871000,
+    "date": "2026-12-30",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "XRP/USDT:USDT",
+    "bot": "2. Bot Altcoin M15 (v10.4)",
+    "gross": -0.165,
+    "fee": 0.039922,
+    "net": -0.204922,
+    "win": false
   }
 }
