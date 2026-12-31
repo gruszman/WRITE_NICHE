@@ -921,5 +921,44 @@
     "fee": 0.020408,
     "net": 0.166592,
     "win": true
+  },
+  "mexc_XAU/USDT:USDT_buy_1798539741000": {
+    "ts": 1798539741000,
+    "date": "2026-12-29",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "XAU/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": 0.01546,
+    "fee": 0.002892,
+    "net": 0.012568,
+    "win": true
+  },
+  "mexc_XAU/USDT:USDT_buy_1798607699000": {
+    "ts": 1798607699000,
+    "date": "2026-12-30",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "XAU/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": -0.0806,
+    "fee": 0.028505,
+    "net": -0.109105,
+    "win": false
+  },
+  "mexc_ETH/USDT:USDT_sell_1798677469000": {
+    "ts": 1798677469000,
+    "date": "2026-12-31",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "ETH/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": 0.416,
+    "fee": 0.025615,
+    "net": 0.390385,
+    "win": true
   }
 }
