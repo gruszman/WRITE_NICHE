@@ -973,5 +973,18 @@
     "fee": 0.039048,
     "net": -0.208648,
     "win": false
+  },
+  "mexc_BNB/USDT:USDT_sell_1798726854000": {
+    "ts": 1798726854000,
+    "date": "2026-12-31",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "BNB/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": -0.144,
+    "fee": 0.030365,
+    "net": -0.174365,
+    "win": false
   }
 }
