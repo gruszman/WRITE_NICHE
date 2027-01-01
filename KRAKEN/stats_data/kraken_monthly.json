@@ -1,0 +1,29 @@
+{
+  "2026-12": {
+    "period": "2026-12",
+    "gross": -6.267,
+    "fee": 1.2305,
+    "net": -7.4975,
+    "trades": 22,
+    "wins": 10,
+    "wr": 45.5,
+    "bots": {
+      "3. Bot PAXG M30 (JIFU v3 Pro)": {
+        "gross": -1.3546,
+        "fee": 0.1895,
+        "net": -1.5441,
+        "trades": 2,
+        "wins": 0,
+        "wr": 0.0
+      },
+      "2. Bot Altcoin M15 (v10.7 Pro)": {
+        "gross": -4.9124,
+        "fee": 1.041,
+        "net": -5.9534,
+        "trades": 20,
+        "wins": 10,
+        "wr": 50.0
+      }
+    }
+  }
+}

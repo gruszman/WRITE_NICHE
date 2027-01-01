@@ -284,5 +284,18 @@
     "fee": 0.082739,
     "net": -1.185239,
     "win": false
+  },
+  "kraken_XRP/USD:USD_sell_1798676138460": {
+    "ts": 1798676138460,
+    "date": "2026-12-31",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "XRP/USD:USD",
+    "bot": "2. Bot Altcoin M15 (v10.7 Pro)",
+    "gross": -3.4238,
+    "fee": 0.05913,
+    "net": -3.48293,
+    "win": false
   }
 }
