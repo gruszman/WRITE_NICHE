@@ -986,5 +986,18 @@
     "fee": 0.030365,
     "net": -0.174365,
     "win": false
+  },
+  "mexc_XAU/USDT:USDT_sell_1798797666000": {
+    "ts": 1798797666000,
+    "date": "2027-01-01",
+    "week": "2026-W53",
+    "month": "2027-01",
+    "year": "2027",
+    "symbol": "XAU/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": 0.0033,
+    "fee": 0.028671,
+    "net": -0.025371,
+    "win": false
   }
 }
