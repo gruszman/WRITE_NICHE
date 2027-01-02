@@ -1077,5 +1077,44 @@
     "fee": 0.028602,
     "net": -0.110802,
     "win": false
+  },
+  "mexc_BNB/USDT:USDT_buy_1798898908000": {
+    "ts": 1798898908000,
+    "date": "2027-01-02",
+    "week": "2026-W53",
+    "month": "2027-01",
+    "year": "2027",
+    "symbol": "BNB/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": 0.5954,
+    "fee": 0.014649,
+    "net": 0.580751,
+    "win": true
+  },
+  "mexc_BNB/USDT:USDT_buy_1798899012000": {
+    "ts": 1798899012000,
+    "date": "2027-01-02",
+    "week": "2026-W53",
+    "month": "2027-01",
+    "year": "2027",
+    "symbol": "BNB/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": 0.5452,
+    "fee": 0.014689,
+    "net": 0.530511,
+    "win": true
+  },
+  "mexc_BNB/USDT:USDT_buy_1798912256000": {
+    "ts": 1798912256000,
+    "date": "2027-01-02",
+    "week": "2026-W53",
+    "month": "2027-01",
+    "year": "2027",
+    "symbol": "BNB/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": -0.0384,
+    "fee": 0.028769,
+    "net": -0.067169,
+    "win": false
   }
 }
