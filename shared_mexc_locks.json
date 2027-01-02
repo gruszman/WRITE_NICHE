@@ -1,6 +1,10 @@
 {
+  "BNB/USDT:USDT": {
+    "owner": "BOT2_SMC_V9",
+    "ts": 1798873171.8626459
+  },
   "XAU/USDT:USDT": {
     "owner": "BOT2_SMC_V9",
-    "ts": 1798851617.6051486
+    "ts": 1798873171.8703983
   }
 }

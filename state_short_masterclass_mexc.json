@@ -1,7 +1,24 @@
 {
   "last_signal_ts": {
-    "BTC/USDT:USDT": 1798747200000,
-    "XAU/USDT:USDT": 1798569900000
+    "BTC/USDT:USDT": 1798864200000,
+    "XAU/USDT:USDT": 1798866000000
   },
-  "positions": {}
+  "positions": {
+    "BTC/USDT:USDT": {
+      "side": "short",
+      "qty": 15.0,
+      "entry": 46984.3,
+      "sl": 47454.143000000004,
+      "tp": 46138.5826,
+      "opened_ts": 1798865127
+    },
+    "XAU/USDT:USDT": {
+      "side": "short",
+      "qty": 21.0,
+      "entry": 3563.4,
+      "sl": 3599.034,
+      "tp": 3499.2588,
+      "opened_ts": 1798866931
+    }
+  }
 }
