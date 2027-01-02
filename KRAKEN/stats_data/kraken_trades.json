@@ -297,5 +297,31 @@
     "fee": 0.05913,
     "net": -3.48293,
     "win": false
+  },
+  "kraken_SUI/USD:USD_sell_1798843378126": {
+    "ts": 1798843378126,
+    "date": "2027-01-01",
+    "week": "2026-W53",
+    "month": "2027-01",
+    "year": "2027",
+    "symbol": "SUI/USD:USD",
+    "bot": "2. Bot Altcoin M15 (v10.7 Pro)",
+    "gross": -0.9911,
+    "fee": 0.08189,
+    "net": -1.07299,
+    "win": false
+  },
+  "kraken_SOL/USD:USD_sell_1798848784877": {
+    "ts": 1798848784877,
+    "date": "2027-01-02",
+    "week": "2026-W53",
+    "month": "2027-01",
+    "year": "2027",
+    "symbol": "SOL/USD:USD",
+    "bot": "2. Bot Altcoin M15 (v10.7 Pro)",
+    "gross": -0.7978,
+    "fee": 0.081599,
+    "net": -0.879399,
+    "win": false
   }
 }

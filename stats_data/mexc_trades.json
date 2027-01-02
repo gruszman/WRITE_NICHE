@@ -1012,5 +1012,57 @@
     "fee": 0.025867,
     "net": 0.066133,
     "win": true
+  },
+  "mexc_BNB/USDT:USDT_buy_1798698605000": {
+    "ts": 1798698605000,
+    "date": "2026-12-31",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "BNB/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": -0.8332,
+    "fee": 0.029814,
+    "net": -0.863014,
+    "win": false
+  },
+  "mexc_ETH/USDT:USDT_buy_1798402529000": {
+    "ts": 1798402529000,
+    "date": "2026-12-27",
+    "week": "2026-W52",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "ETH/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": -0.3298,
+    "fee": 0.025412,
+    "net": -0.355212,
+    "win": false
+  },
+  "mexc_ETH/USDT:USDT_buy_1798671604000": {
+    "ts": 1798671604000,
+    "date": "2026-12-31",
+    "week": "2026-W53",
+    "month": "2026-12",
+    "year": "2026",
+    "symbol": "ETH/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": -0.167,
+    "fee": 0.025148,
+    "net": -0.192148,
+    "win": false
+  },
+  "mexc_ETH/USDT:USDT_buy_1798817404000": {
+    "ts": 1798817404000,
+    "date": "2027-01-01",
+    "week": "2026-W53",
+    "month": "2027-01",
+    "year": "2027",
+    "symbol": "ETH/USDT:USDT",
+    "bot": "3. Bot SMC Async (v9)",
+    "gross": 0.0961,
+    "fee": 0.02587,
+    "net": 0.07023,
+    "win": true
   }
 }

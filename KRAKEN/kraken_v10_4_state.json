@@ -1,13 +1,13 @@
 {
   "positions": {},
   "cooldowns": {
-    "SUI/USD:USD": 1798680280.7274678,
+    "SUI/USD:USD": 1798845181.964086,
     "XRP/USD:USD": 1798678548.3035173,
-    "SOL/USD:USD": 1797613887.34113
+    "SOL/USD:USD": 1798850588.2556808
   },
   "daily": {
-    "date": "2027-01-01",
-    "pnl": 0.0,
-    "loss_streak": 0
+    "date": "2027-01-02",
+    "pnl": -0.9099999999999979,
+    "loss_streak": 1
   }
 }
